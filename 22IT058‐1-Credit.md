@@ -16,10 +16,12 @@
 
 5.Git Push Initiated
 
-![Capture-3](https://github.com/user-attachments/assets/993fa96c-4f10-49a6-9654-6af9c0e43806)
+![Capture-4](https://github.com/user-attachments/assets/97e0dc9b-f3d6-4395-8f34-bcda29ae0c46)
 
 6.Git Push Output
 
-![Capture-4](https://github.com/user-attachments/assets/97e0dc9b-f3d6-4395-8f34-bcda29ae0c46)
+![Capture-3](https://github.com/user-attachments/assets/993fa96c-4f10-49a6-9654-6af9c0e43806)
+
+
 
  
