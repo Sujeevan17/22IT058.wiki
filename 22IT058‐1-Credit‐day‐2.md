@@ -24,3 +24,18 @@ Docker ps,ps-a,rm:
 
 ![docker ps](https://github.com/user-attachments/assets/e9bfc57e-f8ad-47f9-bacc-b09ef3273450)
 
+Docker pull docker
+
+![docker pull docker](https://github.com/user-attachments/assets/d2da0f22-3160-4294-9721-f422745e96d3)
+
+Docker run docker
+
+![docker run docker ](https://github.com/user-attachments/assets/1b0f03f5-5de4-46ed-a271-1a4adf867a5d)
+
+Docker run -d docker,ps-a
+
+![Screenshot 2025-03-01 144237](https://github.com/user-attachments/assets/9430bcc2-51f3-44d5-a510-b6b4e6768d40)
+
+Docker localhost
+
+![Screenshot 2025-03-01 144746](https://github.com/user-attachments/assets/74db030d-37cc-4036-b95a-bbeb4ab6c7c1)
