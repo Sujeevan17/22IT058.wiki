@@ -39,3 +39,6 @@ Docker run -d docker,ps-a
 Docker localhost
 
 ![Screenshot 2025-03-01 144746](https://github.com/user-attachments/assets/74db030d-37cc-4036-b95a-bbeb4ab6c7c1)
+
+
+![Screenshot 2025-03-01 145202](https://github.com/user-attachments/assets/709ce23a-fb9a-44d6-a1d0-f51811bc0032)
